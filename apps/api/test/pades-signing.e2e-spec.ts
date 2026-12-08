@@ -67,6 +67,11 @@ const TEST_ENV_BASE: Omit<AppEnv, 'PDF_SIGNING_LOCAL_P12_PATH' | 'PDF_SIGNING_LO
   EMAIL_PREFERENCES_URL: 'mailto:privacy@seald.nromomentum.com?subject=Email%20preferences',
   PDF_SIGNING_PROVIDER: 'local',
   PDF_SIGNING_TSA_URL: 'https://freetsa.org/tsr',
+  // freetsa.org alone made this suite depend on one public TSA; on 2026-12-08 it
+  // rejected every request ("Error during serial number generation"). The client
+  // rotates left-to-right (MultiTsaClient), so the test still hits a real TSA.
+  PDF_SIGNING_TSA_URLS:
+    'https://freetsa.org/tsr,http://timestamp.digicert.com,http://timestamp.sectigo.com',
   WORKER_ENABLED: false,
   GDRIVE_GOTENBERG_URL: 'http://gotenberg:3000',
   GDRIVE_CONVERSION_MAX_BYTES: 26_214_400,
