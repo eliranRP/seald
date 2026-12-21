@@ -68,7 +68,7 @@
     "eslint-plugin-storybook": "11.0.5",
     "globals": "^17.15.0",
     "jsdom": "25.0.1",
-    "playwright-bdd": "^9",
+    "playwright-bdd": "^10",
     "rollup-plugin-visualizer": "^7.3.0",
     "storybook": "11.0.5",
     "typescript": "6.0.3",
